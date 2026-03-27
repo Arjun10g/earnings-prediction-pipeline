@@ -1,0 +1,28 @@
+# Environment
+.venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Data — large files, not versioned
+data/raw/
+data/processed/
+
+# Model artifacts — large binaries
+models/*.pkl
+models/*.pt
+models/*.db
+models/xgb_val_data.parquet
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
+
+# Notebooks
+.ipynb_checkpoints/

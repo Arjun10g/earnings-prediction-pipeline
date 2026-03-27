@@ -1,0 +1,20 @@
+{
+  "n_transformer_layers": 5,
+  "n_attention_heads": 6,
+  "embed_dim": 128,
+  "ffn_dim_multiplier": 4,
+  "fusion_hidden_dim": 256,
+  "fusion_n_layers": 2,
+  "dropout_transformer": 0.2,
+  "dropout_fusion": 0.15000000000000002,
+  "weight_decay": 2.421708298480317e-05,
+  "learning_rate": 0.0003791076438864681,
+  "batch_size": 32,
+  "lr_warmup_steps": 400,
+  "max_epochs": 100,
+  "early_stop_patience": 10,
+  "loss_alpha_final": 0.7,
+  "loss_alpha_warmup": 0.5,
+  "loss_alpha_warmup_epochs": 17,
+  "pca_components": 16
+}
