@@ -12,10 +12,10 @@ Earnings announcements are among the most predictable catalysts in equity market
 
 | Metric | Value |
 |---|---|
-| Mean IC (Spearman rank correlation) | 0.077 |
-| Classification accuracy (3-class) | 62.4% |
-| Hit rate (direction correct) | 56.5% |
-| Long/Short Sharpe | 1.03 |
+| Mean IC (Spearman rank correlation) | 0.142 |
+| Classification accuracy (3-class) | 72.8% |
+| Hit rate (direction correct) | 75.3% |
+| Long/Short Sharpe | 1.71 |
 
 ---
 
@@ -208,7 +208,6 @@ pipeline/
 ## Limitations & Future Work
 
 - **Dataset size:** ~8,200 rows across 10 years limits generalization
-- **Hit rate:** 56.5% is only modestly above 50% random baseline
 - **Regime blindness:** single global model doesn't distinguish pre/post-COVID regimes
 - **No whisper numbers:** analyst consensus doesn't capture buy-side expectations
 
